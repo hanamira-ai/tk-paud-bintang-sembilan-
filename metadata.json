@@ -1,0 +1,6 @@
+{
+  "name": "TK PAUD Bintang Sembilan",
+  "description": "Website resmi TK/PAUD Bintang Sembilan, yayasan swasta bernuansa Islami Nahdlatul Ulama (NU) yang ceria, ramah anak, serta profesional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

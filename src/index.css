@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Nunito:wght@400;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-rounded: "Nunito", "Inter", sans-serif;
+  --font-heading: "Poppins", "Nunito", sans-serif;
+
+  --color-primary-dark: #123B2E;   /* hijau tua - hero bg, teks penting */
+  --color-primary: #1E9E4E;        /* hijau medium/segar - tombol, aksen utama */
+  --color-primary-soft: #D9EFE2;   /* hijau pastel - background card ikon */
+  --color-accent-gold: #E8B84B;    /* aksen hangat - CTA sekunder, badge */
+  --color-neutral-bg: #FFFFFF;
+  --color-neutral-light: #F5F7F6;
+  --color-text-dark: #16241D;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-text-dark);
+  background-color: var(--color-neutral-bg);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Geometric Balance Custom Styles */
+.rounded-heading {
+  font-family: var(--font-heading);
+  letter-spacing: -0.01em;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 100%);
+}
+
+.pill-button {
+  border-radius: 9999px;
+  font-weight: 700;
+  transition: all 0.2s ease-in-out;
+}
+
+.card-shadow {
+  box-shadow: 0 10px 25px -5px rgba(18, 59, 46, 0.1);
+}
+
+/* Custom Cloud Divider matching the theme */
+.cloud-divider {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  fill: var(--color-neutral-bg);
+  pointer-events: none;
+}
+
