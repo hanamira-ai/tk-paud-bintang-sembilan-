@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { Sparkles, Calendar, BookOpen } from 'lucide-react';
 import { SCHOOL_NAME, SCHOOL_TAGLINE, SCHOOL_SUBTITLE } from '../data';
+import heroKidsImg from '../assets/images/happy_kindergarten_kids_1784606995920.jpg';
 
 interface HeroProps {
   onNavigateToSPMB: () => void;
@@ -112,7 +113,7 @@ export default function Hero({ onNavigateToSPMB, onNavigateToPrograms }: HeroPro
             {/* Main Framed Photo */}
             <div className="relative z-10 bg-white p-3 rounded-3xl shadow-2xl transform rotate-1 hover:rotate-0 transition-all duration-500 max-w-sm sm:max-w-md">
               <img
-                src="/src/assets/images/happy_kindergarten_kids_1784606995920.jpg"
+                src={heroKidsImg}
                 alt="Smiling Kindergarten Children"
                 className="rounded-2xl w-full h-auto object-cover border border-gray-100"
                 referrerPolicy="no-referrer"

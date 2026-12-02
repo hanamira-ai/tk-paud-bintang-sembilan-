@@ -1,4 +1,6 @@
 import { ProgramItem, GalleryItem, FAQItem, TestimonialItem, SPMBStep, AgendaItem } from './types';
+import mplsOpeningImg from './assets/images/mpls_opening_ceremony_1796176375669.jpg';
+import harlahTorchImg from './assets/images/harlah_torch_parade_1796176375872.jpg';
 
 export const SCHOOL_NAME = "TK PAUD Bintang Sembilan";
 export const SCHOOL_TAGLINE = "Membentuk Generasi Cerdas, Kreatif & Berakhlak Mulia";
@@ -59,7 +61,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: "gal-1",
     title: "Upacara Pembukaan MPLS",
     category: "mpls",
-    imageUrl: "/src/assets/images/mpls_opening_ceremony_1796176375669.jpg"
+    imageUrl: mplsOpeningImg
   },
   {
     id: "gal-2",
@@ -83,7 +85,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: "gal-5",
     title: "Pawai Obor Keliling Harlah",
     category: "acara_tahunan",
-    imageUrl: "/src/assets/images/harlah_torch_parade_1796176375872.jpg"
+    imageUrl: harlahTorchImg
   },
   {
     id: "gal-6",
